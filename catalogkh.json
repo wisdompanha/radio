@@ -170,19 +170,6 @@
       "site": "https://bayontv.com.kh"
     },
     {
-      "id": "tv_btv",
-      "title": "BTV News",
-      "album": "Khmer Live TV",
-      "artist": "BTV News Cambodia",
-      "genre": "TV",
-      "source": "https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8",
-      "image": "https://i.imgur.com/sUHiRj3.png",
-      "trackNumber": 1,
-      "totalTrackCount": 1,
-      "duration": -1,
-      "site": ""
-    },
-    {
       "id": "tv_fresh",
       "title": "Fresh News TV",
       "album": "Khmer Live TV",
